@@ -22,6 +22,8 @@ For each requested action, decide whether it is:
 - **Not feasible or outside scope:** explain the concrete constraint and its consequence, narrow claims, and propose a defensible alternative where appropriate. Do not describe unperformed work as completed.
 - **Disputed:** engage respectfully with the scientific concern, provide evidence and reasoning, and specify any manuscript clarification. Do not invent agreement, evidence, or editorial approval.
 
+When a reviewer suggests a source, verify its identity, content, relevance and actual support before citing it; explain a principled exclusion respectfully. Do not present the authors' own unsupported claim as independent corroboration. If a reviewer interprets an ambiguous description of the study, check the actual methods and artifacts before accepting that interpretation as fact; clarify any remaining uncertainty.
+
 ## 3. Make substantive changes traceable
 
 Before running new analyses, state the research question, data and inclusion criteria, comparison, units, analysis plan, assumptions, and intended reporting. Preserve inputs and scripts; record versions, seeds where relevant, software and hardware, dependencies, failures, exclusions, and deviations. For human, animal, clinical, cultural, historical, or qualitative work, assess the relevant ethics approval, consent, privacy, provenance, community obligations, and context; computational checks are not substitutes for subject expertise.

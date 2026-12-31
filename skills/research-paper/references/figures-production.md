@@ -24,7 +24,7 @@ A caption should let a reader understand the exhibit without guessing: identify 
 
 For tables, identify the population, comparison, measurement units, sample counts and time point; define columns, footnotes, abbreviations, missing values and significance markers. Align numerical precision with measurement precision and uncertainty. Use consistent decimal places within comparable columns, but do not suppress meaningful differences or present calculated digits as measured precision. Indicate if the best value or emphasis is determined by a specified criterion; explain ties and whether higher or lower is better.
 
-Treat the text, table, caption, underlying calculation and supplement as one evidence chain. Independently recompute selected values when practical and confirm aggregation, denominators, rounding, missingness and ranking. Distinguish counts of people, specimens, observations, clusters, documents and experiments; each answers a different question. Cite every exhibit in the body in the order required by the venue, and check that captions match their actual panels and numbers.
+Treat the text, table, caption, underlying calculation and supplement as one evidence chain. Independently recompute selected values when practical and confirm aggregation, denominators, rounding, missingness and ranking. Distinguish counts of people, specimens, observations, clusters, documents and experiments; each answers a different question. Cite every exhibit in the body in the order required by the venue, and explain its role and key evidence in the narrative without overstating what it shows. Check that captions match their actual panels and numbers.
 
 ## 4. Format and delivery
 
