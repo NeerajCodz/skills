@@ -8,6 +8,8 @@ Adapt this list to the actual venue, discipline, study type and article type. An
 - [ ] Data provenance, selection, exclusions, missingness, comparison conditions, measurement units and uncertainty are documented as applicable.
 - [ ] Applicable ethics approval, consent, registration, protocol amendments and reporting guideline are verified with the authors; no approval is invented.
 - [ ] Claims, numerical values, figures, tables and source evidence agree; deviations, limitations and negative results are not concealed.
+- [ ] Each quantitative comparison states its actual inputs, evaluation population, metrics, independent units and information available at use time; differences in definitions and aggregation are explained.
+- [ ] Any sensitivity, ablation, transfer, class-specific or event-time analysis identifies its sample support, exclusions, limitations and relevant uncertainty. New claims are supported by completed analyses, with refitting where required.
 - [ ] Reproducibility and data/code/material availability statements reflect files that readers will actually be able to access, including restrictions.
 
 ## Writing and citations

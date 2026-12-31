@@ -19,6 +19,7 @@ Use for substantive research manuscripts, literature reviews, reviewer responses
 ## Read by task
 
 - [Research design and reporting](references/design-methods.md): methods, study designs, measurement, analysis, qualitative and theoretical work.
+- [Quantitative evaluation](references/quantitative-evaluation.md): measurement contracts, comparison design, predictive models, uncertainty, robustness, and event outcomes when applicable.
 - [Writing and structure](references/writing-structure.md): paper types, section-by-section guidance, argument and style.
 - [Evidence and literature](references/evidence-literature.md): searching, reading, citing, provenance and synthesis.
 - [Venue and ethics](references/venues-ethics.md): publisher policies, reporting guidance, ethics and official template links.
