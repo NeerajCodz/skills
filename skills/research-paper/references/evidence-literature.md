@@ -9,7 +9,7 @@ Use this reference for literature discovery, evidence synthesis, source verifica
 3. Record what was found, screened, retrieved, excluded and why, and the evidence actually examined. For systematic reviews follow a suitable protocol, screening and appraisal method, independent review where appropriate, a deduplication strategy, and a transparent flow record. Do not label a selective search systematic.
 4. Extract source metadata and information into an evidence matrix: source identifier/version; design and data; sample and context; key findings with quantities and uncertainty; assumptions, limitations, conflicts and funding; relevance to the present claim. Keep source-based observations separate from your interpretation.
 5. Assess study quality and fit to the question, not merely venue prestige. Consider source provenance, design, selection, measurement, biases, confounding, uncertainty, reproducibility, conflicting evidence, funding interests and relevance. For theoretical or interpretive scholarship consider axioms, argument validity, provenance, context, alternative readings and boundaries.
-6. Synthesize agreements, disagreements, strengths and gaps thematically. A review should explain how studies relate and what can or cannot be inferred. Identify preprints as unreviewed when their peer-review status is unverified. Track withdrawals, corrections and later versions.
+6. Synthesize agreements, disagreements, strengths and gaps thematically. A review should explain how studies relate and what can or cannot be inferred. Identify a preprint as such and state that peer-review status is unverified when it has not been confirmed. Track withdrawals, corrections and later versions.
 
 ## Citation verification
 

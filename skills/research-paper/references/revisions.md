@@ -11,9 +11,9 @@ Use this reference for author-side revisions, editorial queries, resubmission, a
 
 ## 2. Build a private response matrix
 
-Create one row per distinct request, even when several requests occur in one paragraph. Include: internal identifier; reviewer/editor role; concise request in your own words; affected locations; issue type; proposed action; evidence required; owner; status; final manuscript location; response; and verification. Keep the original report private; do not publish reviewer wording unless permission permits.
+Use the [private review matrix](../templates/private-review-matrix.md) if helpful; keep it separate from the response letter. Create one row per distinct request, even when several requests occur in one paragraph. Include: internal identifier; reviewer/editor role; concise request in your own words; affected locations; issue type; proposed action; evidence required; owner; status; final manuscript location; response; and verification. Keep the original report private; do not publish reviewer wording unless permission permits.
 
-Classify requests as clarification, literature, methods, data, analysis, interpretation, reporting, presentation, ethics, availability, or editorial production. Note dependencies: a change to an analysis can require updated tables, figures, abstract, discussion, supplementary files, response letter, and data statement. Work from root causes before wording. Track related requests together while responding to each individually.
+Classify requests as clarification, literature, methods, data, analysis, interpretation, reporting, presentation, ethics, availability, or editorial production. Note dependencies: a change to an analysis can require updated tables, figures, abstract, discussion, supplementary files, response letter, and data statement. Work from root causes before wording. Track related requests together while responding to each individually. For every row connect the requested evidence, input and analysis versions, actual output artifact, affected claims, response location and independent check. Mark a row complete only after its evidence and final files have been checked; distinguish unperformed work, partial work and author decisions from completion. Prior checklists and response letters are leads, not proof that the current deliverable is correct.
 
 For each requested action, decide whether it is:
 
@@ -46,7 +46,7 @@ Never imply that authors accepted a claim or that reviewers approved an answer w
 
 Make the clean version from the approved working source. When requested, provide a marked version compared against the **specified** baseline, rather than an intermediate draft. Use Word track changes, document comparison, or a clearly explained visual scheme according to venue requirements. Review moves, formatting, equations, tables, figure replacements, and references: automated comparisons can miss or over-mark changes. Clearly distinguish substantive change from formatting, and make sure highlighting does not obscure text or alter the clean version. Preserve editable sources; render PDFs where requested.
 
-When existing graphical content must be retained, compare the full figure and table inventory before and after, inspect every page, and document any agreed removals or replacements. A lower page count alone does not establish data loss, but unexplained reductions, blank pages, missing objects, and reordered sections require investigation.
+When existing graphical content must be retained, compare the full figure and table inventory before and after, inspect every page, and document any agreed removals or replacements. Text extraction alone can miss tables, anchored objects, text boxes, footnotes and embedded graphics; inspect the document structure and rendered pages before claiming preservation. A lower page count alone does not establish data loss, but unexplained reductions, blank pages, missing objects, and reordered sections require investigation.
 
 ## 6. Answer production and availability queries
 
@@ -58,7 +58,7 @@ For final proofs, verify author names, affiliations, funding, disclosures, permi
 
 ## 7. Release gate and handoff
 
-Independently check that every matrix row is addressed, numbered objects exist and are cited, replacement text is in the final file, references resolve, calculations match outputs, and no tracked changes or comments remain in the clean file unless requested. Confirm the marked copy's baseline, figure formats, package contents, and disclosure/availability statements. Validate the actual files being submitted rather than their names or earlier snapshots.
+Independently check that every matrix row is addressed, numbered objects exist and are cited, replacement text is in the final file, references resolve, calculations match outputs, and no tracked changes or comments remain in the clean file unless requested. Inspect document properties, metadata, hidden text, tracked deletions, embedded files and comments for confidential content; check anonymization against the actual venue instructions. Confirm the marked copy's baseline, figure formats, package contents, and disclosure/availability statements. Validate the actual files being submitted rather than their names or earlier snapshots.
 
 Hand off editable and rendered artifacts, a response letter, any requested marked version, an inventory of attachments, and reproducibility materials as allowed. State incomplete checks, open author decisions, unavailable data, and remaining scientific limitations explicitly. Do not upload, submit, or share confidential material without authorization.
 
