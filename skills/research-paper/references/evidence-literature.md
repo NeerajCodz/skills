@@ -37,3 +37,12 @@ Reporting checklists improve transparency; they do not establish that a design i
 ## Final evidence audit
 
 Trace every figure, table, numeric result, and significant finding to supporting source material or reproducible analysis. Verify that captions, axis labels, units, legends, sample sizes, definitions, versions and narrative agree. Note what remains uncertain, inaccessible, outside the study, or subject to author verification. Never claim that a paper is error-free, compliant, peer reviewed, accepted or guaranteed to be published without direct evidence.
+
+## Published examples to inspect critically
+
+These links illustrate variety, not model papers or mandatory formats. Read the full work, its methods, corrections and venue instructions before using it as an example. Never copy its prose, figures or structure wholesale, and assess relevance to the present question independently.
+
+- A [Frontiers field experiment on warming and plants](https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2024.1353762/full) illustrates an ecological study with field context and species-specific observations. Consider how design, conditions and claims are connected.
+- A [Nature Communications study on economic segregation](https://www.nature.com/articles/s41467-024-49778-w) combines different study settings and discusses limits of applying findings broadly. Compare its research design and limitations with the present study's actual scope.
+- The [FAIR guiding principles paper](https://www.nature.com/articles/sdata201618) is an example of a scholarly principles article; its purpose and structure differ from an experiment.
+- An [arXiv paper on reporting and reproducibility in NLP](https://arxiv.org/abs/2306.09562) examines checklist reporting. Check the latest version and independent publication status before describing its review history. Computational examples do not impose their evaluation conventions on other disciplines.
