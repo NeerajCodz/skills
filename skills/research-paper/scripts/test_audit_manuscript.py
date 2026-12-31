@@ -1,0 +1,42 @@
+#!/usr/bin/env python3
+"""Run with python -m unittest discover -s scripts -p 'test_*.py'."""
+import json
+import subprocess
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+from zipfile import ZipFile
+
+from audit_manuscript import inspect, load_text
+
+
+class AuditTests(unittest.TestCase):
+    def test_findings_are_advisory_and_line_based(self):
+        result = inspect("# Abstract\nTODO: verify citation\nSee Fig. 2 and Table 3.\nAppendix A has details.\n")
+        self.assertEqual(result["placeholders"][0]["line"], 2)
+        self.assertEqual(result["supplement_or_appendix_mentions"][0]["line"], 4)
+        self.assertEqual(result["recognized_headings"][0]["heading"], "Abstract")
+        self.assertEqual({(x["type"], x["number"]) for x in result["figure_table_mentions"]}, {("figure", "2"), ("table", "3")})
+
+    def test_docx_paragraph_extraction(self):
+        xml = b'<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:body><w:p><w:r><w:t>Sample </w:t></w:r><w:r><w:t>text</w:t></w:r></w:p></w:body></w:document>'
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "sample.docx"
+            with ZipFile(path, "w") as z:
+                z.writestr("word/document.xml", xml)
+            self.assertEqual(load_text(path), "Sample text")
+
+    def test_cli_json_and_missing_file(self):
+        script = Path(__file__).with_name("audit_manuscript.py")
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "sample.md"
+            path.write_text("# Methods\nWorking text.\n", encoding="utf-8")
+            result = subprocess.run([sys.executable, str(script), str(path), "--json"], capture_output=True, text=True, check=True)
+            self.assertEqual(json.loads(result.stdout)["recognized_headings"][0]["heading"], "Methods")
+            missing = subprocess.run([sys.executable, str(script), str(path.parent / "missing.txt")], capture_output=True, text=True)
+            self.assertEqual(missing.returncode, 2)
+
+
+if __name__ == "__main__":
+    unittest.main()
