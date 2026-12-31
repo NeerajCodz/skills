@@ -65,13 +65,13 @@ def main(argv: list[str] | None = None) -> int:
         print(f"Could not read manuscript: {error}", file=sys.stderr)
         return 2
     if args.json:
-        print(json.dumps(report, indent=2, ensure_ascii=False))
+        print(json.dumps(report, indent=2, ensure_ascii=True))
     else:
         print(f"Approximate words: {report['counts']['words_approximate']}; extracted lines: {report['counts']['lines']}")
         for key in ("placeholders", "supplement_or_appendix_mentions", "recognized_headings", "figure_table_mentions"):
             print(f"\n{key.replace('_', ' ').title()} ({len(report[key])}):")
             for item in report[key]:
-                print("  " + json.dumps(item, ensure_ascii=False))
+                print("  " + json.dumps(item, ensure_ascii=True))
         print("\nLimitations:")
         for limitation in report["limitations"]:
             print("  - " + limitation)

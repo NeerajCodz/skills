@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Run with python -m unittest discover -s scripts -p 'test_*.py'."""
 import json
+import os
 import subprocess
 import sys
 import tempfile
@@ -26,6 +27,16 @@ class AuditTests(unittest.TestCase):
             with ZipFile(path, "w") as z:
                 z.writestr("word/document.xml", xml)
             self.assertEqual(load_text(path), "Sample text")
+
+    def test_ascii_console_handles_unicode(self):
+        script = Path(__file__).with_name("audit_manuscript.py")
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "sample.md"
+            path.write_text("TODO: verify café\n", encoding="utf-8")
+            env = dict(os.environ, PYTHONIOENCODING="ascii")
+            for options in ([], ["--json"]):
+                result = subprocess.run([sys.executable, str(script), str(path), *options], capture_output=True, env=env)
+                self.assertEqual(result.returncode, 0, result.stderr)
 
     def test_cli_json_and_missing_file(self):
         script = Path(__file__).with_name("audit_manuscript.py")
