@@ -24,9 +24,11 @@ Use for substantive research manuscripts, literature reviews, reviewer responses
 - [Evidence and literature](references/evidence-literature.md): searching, reading, citing, provenance and synthesis.
 - [Venue and ethics](references/venues-ethics.md): publisher policies, reporting guidance, ethics and official template links.
 - [Revision and review](references/revisions.md): reviewer matrices, evidence-backed responses, baselines and highlighted versions.
+- [Independent peer review](references/independent-peer-review.md): critical appraisal, constructive reviewer reports, scope and confidentiality.
+- [Non-quantitative research](references/non-quantitative-research.md): contextual evaluation of qualitative, historical, legal, theoretical and practice-based work.
 - [Figures and production](references/figures-production.md): visual audit, units, accessibility, exports, proofs and packaging.
 - [Templates](templates/): adaptable original outlines and response matrix. Use the exact publisher's official template when required; these are not publisher templates.
-- [Audit script](scripts/audit_manuscript.py): optional, local heuristic for plain-text, Markdown, and DOCX manuscripts. It cannot establish scientific correctness or venue compliance; review results manually.
+- [Audit script](scripts/audit_manuscript.py): optional, local heuristic for plain-text, Markdown, and DOCX manuscripts. It cannot establish scientific correctness or venue compliance; review results manually. Output can contain manuscript text; `--redact` omits excerpts but does not fully anonymize the report or execution logs.
 
 ## Hard boundaries
 
