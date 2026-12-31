@@ -25,7 +25,7 @@ Use for substantive research manuscripts, literature reviews, reviewer responses
 - [Revision and review](references/revisions.md): reviewer matrices, evidence-backed responses, baselines and highlighted versions.
 - [Figures and production](references/figures-production.md): visual audit, units, accessibility, exports, proofs and packaging.
 - [Templates](templates/): adaptable original outlines and response matrix. Use the exact publisher's official template when required; these are not publisher templates.
-- [Audit script](scripts/audit_manuscript.py): optional, local heuristic for plain-text/Markdown manuscripts. It cannot establish scientific correctness or venue compliance; review results manually.
+- [Audit script](scripts/audit_manuscript.py): optional, local heuristic for plain-text, Markdown, and DOCX manuscripts. It cannot establish scientific correctness or venue compliance; review results manually.
 
 ## Hard boundaries
 
