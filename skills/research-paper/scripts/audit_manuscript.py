@@ -33,7 +33,7 @@ def load_text(path: Path) -> str:
     return path.read_text(encoding="utf-8-sig")
 
 
-def inspect(text: str) -> dict:
+def inspect(text: str, redact: bool = False) -> dict:
     lines = text.splitlines()
     placeholders = [{"line": i, "text": line.strip()[:240]} for i, line in enumerate(lines, 1) if PLACEHOLDER.search(line)]
     supplements = [{"line": i, "text": line.strip()[:240]} for i, line in enumerate(lines, 1) if SUPPLEMENT.search(line)]
@@ -43,6 +43,12 @@ def inspect(text: str) -> dict:
         candidate = re.sub(r"^\s*(?:#+\s*|\d+(?:\.\d+)*[.)]?\s+)", "", line).strip(" :")
         if len(candidate) <= 70 and candidate.lower() in SECTION_NAMES:
             headings.append({"line": i, "heading": candidate})
+    if redact:
+        # Remove source excerpts, including the original heading spelling.
+        # Line/paragraph indices and aggregate metadata remain informative.
+        placeholders = [{"line": item["line"]} for item in placeholders]
+        supplements = [{"line": item["line"]} for item in supplements]
+        headings = [{"line": item["line"]} for item in headings]
     markers = Counter(("figure" if m.group(0).lower().startswith("fig") else "table", m.group(1)) for m in FIGURE.finditer(text))
     return {
         "counts": {"lines": len(lines), "words_approximate": len(text.split())},
@@ -58,9 +64,10 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("manuscript", type=Path)
     parser.add_argument("--json", action="store_true", help="write structured findings to stdout")
+    parser.add_argument("--redact", action="store_true", help="omit matched manuscript excerpts from findings")
     args = parser.parse_args(argv)
     try:
-        report = inspect(load_text(args.manuscript))
+        report = inspect(load_text(args.manuscript), redact=args.redact)
     except (OSError, KeyError, ValueError, BadZipFile, ET.ParseError) as error:
         print(f"Could not read manuscript: {error}", file=sys.stderr)
         return 2

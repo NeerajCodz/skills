@@ -38,6 +38,28 @@ class AuditTests(unittest.TestCase):
                 result = subprocess.run([sys.executable, str(script), str(path), *options], capture_output=True, env=env)
                 self.assertEqual(result.returncode, 0, result.stderr)
 
+    def test_redacted_cli_omits_excerpts_but_preserves_findings(self):
+        script = Path(__file__).with_name("audit_manuscript.py")
+        manuscript = "# Methods\nTODO: confidential-zebra\nAppendix confidential-otter\nSee Fig. 7.\n"
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "sample.md"
+            path.write_text(manuscript, encoding="utf-8")
+            raw = subprocess.run([sys.executable, str(script), str(path), "--json"], capture_output=True, text=True, check=True)
+            original = json.loads(raw.stdout)
+            self.assertIn("confidential-zebra", original["placeholders"][0]["text"])
+            redacted = subprocess.run([sys.executable, str(script), str(path), "--json", "--redact"], capture_output=True, text=True, check=True)
+            report = json.loads(redacted.stdout)
+            self.assertNotIn("confidential-", redacted.stdout)
+            self.assertEqual(report["counts"], original["counts"])
+            self.assertEqual(report["placeholders"], [{"line": 2}])
+            self.assertEqual(report["supplement_or_appendix_mentions"], [{"line": 3}])
+            self.assertEqual(report["recognized_headings"], [{"line": 1}])
+            self.assertEqual(report["figure_table_mentions"], original["figure_table_mentions"])
+            human = subprocess.run([sys.executable, str(script), str(path), "--redact"], capture_output=True, text=True, check=True)
+            self.assertNotIn("confidential-", human.stdout)
+            self.assertIn('"line": 2', human.stdout)
+            self.assertIn('"line": 3', human.stdout)
+
     def test_cli_json_and_missing_file(self):
         script = Path(__file__).with_name("audit_manuscript.py")
         with tempfile.TemporaryDirectory() as tmp:
